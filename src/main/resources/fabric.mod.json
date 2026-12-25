@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "mepo",
+  "version": "1.0.0",
+  "name": "Mepo",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["mepo.MepoMod"],
+    "client": ["mepo.client.MepoClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
